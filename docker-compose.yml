@@ -29,8 +29,7 @@ services:
 
   flaskapp:
 
-    build:
-      context: .
+    image: nrupalsingh/two-tier-flask-app:latest
 
     container_name: flaskapp
 
